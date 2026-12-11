@@ -38,54 +38,10 @@ This year I went deep on **vibe coding**: building real software with coding age
 
 ## Stack
 
-**Languages**<br>
-![Rust](https://img.shields.io/badge/Rust-171717?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-171717?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-171717?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-171717?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-171717?style=flat-square&logo=postgresql&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-171717?style=flat-square&logo=gnubash&logoColor=white)
-
-**Backend and apps**<br>
-![Spring](https://img.shields.io/badge/Spring-171717?style=flat-square&logo=spring&logoColor=white)
-![Quarkus](https://img.shields.io/badge/Quarkus-171717?style=flat-square&logo=quarkus&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-171717?style=flat-square&logo=fastapi&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-171717?style=flat-square&logo=tauri&logoColor=white)
-![React](https://img.shields.io/badge/React-171717?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-171717?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-171717?style=flat-square&logo=tailwindcss&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-171717?style=flat-square&logo=flutter&logoColor=white)
-
-**Data and infrastructure**<br>
-![Kafka](https://img.shields.io/badge/Kafka-171717?style=flat-square&logo=apachekafka&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-171717?style=flat-square&logo=mysql&logoColor=white)
-![Postgres](https://img.shields.io/badge/Postgres-171717?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-171717?style=flat-square&logo=redis&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-171717?style=flat-square&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-171717?style=flat-square&logo=firebase&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-171717?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-171717?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-171717?style=flat-square&logo=googlecloud&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-171717?style=flat-square&logo=vercel&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-171717?style=flat-square&logo=railway&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-171717?style=flat-square&logo=grafana&logoColor=white)
-
-**Agents and AI tooling**<br>
-![Claude Code](https://img.shields.io/badge/Claude_Code-171717?style=flat-square&logo=claude&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-171717?style=flat-square&logo=openai&logoColor=white)
-![OpenCode](https://img.shields.io/badge/OpenCode-171717?style=flat-square)
-![Cursor](https://img.shields.io/badge/Cursor-171717?style=flat-square&logo=cursor&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-171717?style=flat-square&logo=modelcontextprotocol&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-171717?style=flat-square&logo=jupyter&logoColor=white)
-
-**Product and everyday tools**<br>
-![Jira](https://img.shields.io/badge/Jira-171717?style=flat-square&logo=jira&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-171717?style=flat-square&logo=figma&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-171717?style=flat-square&logo=tableau&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-171717?style=flat-square&logo=github&logoColor=white)
-![Bitbucket](https://img.shields.io/badge/Bitbucket-171717?style=flat-square&logo=bitbucket&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-171717?style=flat-square&logo=visualstudiocode&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-171717?style=flat-square&logo=intellijidea&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/stack-dark.svg">
+  <img src="img/stack-light.svg" alt="Tech stack: Rust, Tauri, Python, TypeScript, Java, Spring, Quarkus, FastAPI, SQL, Bash, React, Next.js, Kafka, MySQL, Postgres, Redis, Supabase, Firebase, Docker, AWS, Google Cloud, Vercel, Railway, Grafana, Tailwind CSS, Flutter, Jupyter, Jira, Figma, Tableau, GitHub, Bitbucket, VS Code, IntelliJ IDEA, Git, Linux" width="100%">
+</picture>
 
 ## Quick facts
 
