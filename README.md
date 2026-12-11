@@ -18,32 +18,45 @@ Currently building product at [DIB Travel](https://dibtravel.com/product-new/) i
 
 ---
 
-### What I do
+### Fullstack Product Manager
 
-Product Manager by trade, solo builder and coder by habit. I love to code, build, automate and organize (with and without AI), and I mix technical depth with business skills and product sense.
+I work on both sides of a product. On the product side that means turning customer pain and business needs into strategy, priorities and clear scope. On the build side I write the code, work with the data, and ship. I don't hand over a spec and hope: I can prototype it, read the system it lands in, and talk to the engineers building it.
 
-My side projects revolve around **developer tooling**, **AI** and **personal productivity tools**.
+My focus is product strategy, payments and fintech, and developer tools, and making chaos manageable along the way.
 
-### Built with
+### What I'm building
 
-![TypeScript](https://img.shields.io/badge/TypeScript-1c1917?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-1c1917?style=flat-square&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-1c1917?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1c1917?style=flat-square&logo=tailwindcss&logoColor=white)
+This year I went deep on **vibe coding**: building real software with coding agents, with enough structure that it stays reliable. I build tools for that workflow and use them every day.
+
+| Project | What it is |
+|---|---|
+| [**indexed**](https://github.com/LennardZuendorf/indexed) | Fully local, multi-source context search for coding agents. A semantic index over code, docs, issues and wikis, served over CLI and MCP to Claude Code, Codex, Cursor and more. [indexed.sh](https://indexed.sh) |
+| [**vibe**](https://github.com/LennardZuendorf/vibe) | Vibe coding with structure. Specs, a gated flow, headless review, task workspaces and one config store for every agent you use, in a single Rust binary. |
+| [**shards**](https://github.com/LennardZuendorf/shards) | Tasks for humans and agents, in Markdown you own. A Rust CLI and MCP server, plus a macOS app, so agents claim and finish work the same way you do. |
+
+### Stack
+
+![Rust](https://img.shields.io/badge/Rust-1c1917?style=flat-square&logo=rust&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-1c1917?style=flat-square&logo=tauri&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-1c1917?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-1c1917?style=flat-square&logo=fastapi&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-1c1917?style=flat-square&logo=supabase&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-1c1917?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/Java-1c1917?style=flat-square&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-1c1917?style=flat-square&logo=spring&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-1c1917?style=flat-square&logo=apachekafka&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-1c1917?style=flat-square&logo=mysql&logoColor=white)
 
 <details>
 <summary>Full stack and everyday tools</summary>
 
 <br>
 
-**Core:** Python, TypeScript, React, Next.js, Tailwind CSS, Supabase, MySQL, Postgres, Vercel, AWS, Docker, Grafana, Java, Spring
+**Languages and backend:** Rust, Python, TypeScript, Java, Spring, Quarkus, FastAPI, Kafka, Redis
 
-**Frameworks and more:** Quarkus, Flutter, Redis, Jupyter, Firebase, Google Cloud, Tableau, Railway, Kafka
+**Frontend and apps:** React, Next.js, Tailwind CSS, Tauri, Flutter
 
-**Everyday tools:** Jira, Figma, Cursor, VS Code, IntelliJ IDEA, GitHub, Bitbucket
+**Data and infrastructure:** MySQL, Postgres, Supabase, Firebase, Docker, AWS, Google Cloud, Vercel, Railway, Grafana, Tableau, Jupyter
+
+**Everyday tools:** Claude Code, Cursor, VS Code, IntelliJ IDEA, GitHub, Bitbucket, Jira, Figma
 
 </details>
 
@@ -51,4 +64,3 @@ My side projects revolve around **developer tooling**, **AI** and **personal pro
 
 - **Education:** B.Sc. in Business Computing, HTW Berlin (exchange at University of Oslo)
 - **Languages:** English (C1), German (native), Norwegian (A2), learning Swedish
-- **Interests:** Product strategy, payments and fintech, developer tools, systems thinking, and making chaos manageable
