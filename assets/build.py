@@ -3,7 +3,7 @@
 # requires-python = ">=3.10"
 # dependencies = ["fonttools", "brotli"]
 # ///
-"""Draws the README's headings and tech badges as SVGs for light and dark mode, and the project logos.
+"""Draws the README's headings, tech badges, project icons and project titles as SVGs for light and dark mode.
 
 GitHub strips CSS from READMEs, so the look has to live in images. Text becomes outlines, so no font is needed
 to view them. Change the copy below, then run `uv run assets/build.py` (or `pip install fonttools brotli`
@@ -37,7 +37,7 @@ BADGES = [
     "Supabase", "Postgres", "Vercel", "AWS", "Docker", "Grafana", "Tableau",
 ]  # fmt: skip
 
-# name: (size of the drawing, drawing). The logos look the same in both themes.
+# name: (size of the drawing, drawing)
 LOGOS = {
     "indexed": (32, '<g shape-rendering="crispEdges"><rect width="32" height="32" fill="#0B0D10"/><path d="M6 6h9v2h-9zM6 8h2v7h-2zM17 24h9v2h-9zM24 17h2v7h-2z" fill="#F2F4F6"/><rect x="14" y="14" width="4" height="4" fill="#2340FF"/></g>'),
     "shards": (72, '<rect x=".5" y=".5" width="71" height="71" rx="16" fill="#171614" stroke="#3A3733"/><g transform="translate(13.5 15.2) scale(.4167)" fill="none" stroke-width="3.6" stroke-linejoin="round"><path d="M70 2L73.5 13.2Q67.6 31.2 82.8 42.6L92 72L12 96L26 44L70 2Z" stroke="#ECE9E3"/><path d="M85.9 9.3Q80 27.3 95.2 38.7L100.6 19.2Z" stroke="#E8622C"/></g>'),
@@ -92,10 +92,6 @@ def main() -> None:
     def save(name: str, theme: str, content: str) -> None:
         (OUT / f"{name}-{theme}.svg").write_text(content, encoding="utf-8")
 
-    for name, (grid, logo) in LOGOS.items():
-        body = f'<g transform="scale({24 / grid:g})">{logo}</g>'
-        (OUT / f"logo-{name}.svg").write_text(svg(24, 24, f"{name} logo", body), encoding="utf-8")
-
     for theme, c in THEMES.items():
         for text in HEADINGS:
             w = round(code.width(text, 16) + 28)
@@ -106,6 +102,14 @@ def main() -> None:
             w = round(bold.width(text, 12) + 24)
             body = box(w, 28, 6, c) + bold.path(text, 12, 18.3, 12, c["edge"])
             save(f"badge-{slug(text)}", theme, svg(w, 28, text, body))
+
+        for name, (grid, logo) in LOGOS.items():
+            body = box(48, 48, 10, c, 3) + f'<g transform="translate(7 7) scale({34 / grid:g})">{logo}</g>'
+            save(f"icon-{name}", theme, svg(51, 51, f"{name} icon", body))
+
+            w = round(bold.width(name, 16) + 24)
+            body = box(w, 32, 6, c, 3) + bold.path(name, 12, 21, 16, c["edge"])
+            save(f"title-{name}", theme, svg(w + 3, 35, name, body))
 
 
 if __name__ == "__main__":
