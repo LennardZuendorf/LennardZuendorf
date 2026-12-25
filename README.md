@@ -9,22 +9,14 @@ I’m a Fullstack Product Manager, working across and beyond the full product de
 
 <h3><picture><source media="(prefers-color-scheme: dark)" srcset="assets/heading-what-im-building-dark.svg"><img src="assets/heading-what-im-building-light.svg" alt="What I’m Building"></picture></h3>
 
-<table>
-  <tr>
-    <td align="center" valign="top">
-      <a href="https://indexed.sh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-indexed-dark.svg"><img src="assets/card-indexed-light.svg" alt="indexed: Index code, docs, tickets and wikis on your own machine, and let agents search them all. Built with Python, Rich, MCP."></picture></a><br>
-      <a href="https://indexed.sh"><b>Website</b></a> · <a href="https://indexed.sh/docs"><b>Docs</b></a> · <a href="https://github.com/LennardZuendorf/indexed"><b>GitHub</b></a>
-    </td>
-    <td align="center" valign="top">
-      <a href="https://github.com/LennardZuendorf/shards"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-shards-dark.svg"><img src="assets/card-shards-light.svg" alt="shards: Structure and orchestrate shared work for humans and agents: tasks, memories, scratchpads and notes, backed by a Markdown vault. Built with Rust, Tauri, Ratatui."></picture></a><br>
-      <a href="https://github.com/LennardZuendorf/shards"><b>GitHub</b></a>
-    </td>
-    <td align="center" valign="top">
-      <a href="https://github.com/LennardZuendorf/vibe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vibe-dark.svg"><img src="assets/card-vibe-light.svg" alt="vibe: Simple, effective vibe coding with spec and flow frameworks and config tooling, as skills, CLI and MCP. Built with Rust, clap, MCP."></picture></a><br>
-      <a href="https://github.com/LennardZuendorf/vibe"><b>GitHub</b></a>
-    </td>
-  </tr>
-</table>
+<a href="https://indexed.sh"><img src="assets/logo-indexed.svg" alt="indexed logo" width="24" height="24" align="top"></a> **indexed** (Python, Rich, MCP) · [Website](https://indexed.sh) · [Docs](https://indexed.sh/docs) · [GitHub](https://github.com/LennardZuendorf/indexed)<br>
+Index code, docs, tickets and wikis on your own machine, and let agents search them all.
+
+<a href="https://github.com/LennardZuendorf/shards"><img src="assets/logo-shards.svg" alt="shards logo" width="24" height="24" align="top"></a> **shards** (Rust, Tauri, Ratatui) · [GitHub](https://github.com/LennardZuendorf/shards)<br>
+Structure and orchestrate shared work for humans and agents: tasks, memories, scratchpads and notes, backed by a Markdown vault.
+
+<a href="https://github.com/LennardZuendorf/vibe"><img src="assets/logo-vibe.svg" alt="vibe logo" width="24" height="24" align="top"></a> **vibe** (Rust, clap, MCP) · [GitHub](https://github.com/LennardZuendorf/vibe)<br>
+Simple, effective vibe coding with spec and flow frameworks and config tooling, as skills, CLI and MCP.
 
 Side Projects:
 
