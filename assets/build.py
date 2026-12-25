@@ -41,7 +41,7 @@ BADGES = [
 LOGOS = {
     "indexed": (32, '<g shape-rendering="crispEdges"><rect width="32" height="32" fill="#0B0D10"/><path d="M6 6h9v2h-9zM6 8h2v7h-2zM17 24h9v2h-9zM24 17h2v7h-2z" fill="#F2F4F6"/><rect x="14" y="14" width="4" height="4" fill="#2340FF"/></g>'),
     "shards": (72, '<rect x=".5" y=".5" width="71" height="71" rx="16" fill="#171614" stroke="#3A3733"/><g transform="translate(13.5 15.2) scale(.4167)" fill="none" stroke-width="3.6" stroke-linejoin="round"><path d="M70 2L73.5 13.2Q67.6 31.2 82.8 42.6L92 72L12 96L26 44L70 2Z" stroke="#ECE9E3"/><path d="M85.9 9.3Q80 27.3 95.2 38.7L100.6 19.2Z" stroke="#E8622C"/></g>'),
-    "vibe": (96, '<rect width="96" height="96" rx="14" fill="#0A0A0C"/><path d="M16 26H32L40 48L48 26H64L48 70H32Z" fill="#D4FF00"/><rect x="68" y="58" width="14" height="12" fill="#F2F2EE"/>'),
+    "vibe": (96, '<rect width="96" height="96" rx="14" fill="#D4FF00"/><path d="M16 26H32L40 48L48 26H64L48 70H32Z" fill="#0A0A0C"/><rect x="68" y="58" width="14" height="12" fill="#0A0A0C"/>'),
 }  # fmt: skip
 
 
