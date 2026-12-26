@@ -37,10 +37,29 @@ BADGES = [
     "Supabase", "Postgres", "Vercel", "AWS", "Docker", "Grafana", "Tableau",
 ]  # fmt: skip
 
+# The Shards mark has its own colours per theme, in a tight frame: the margin equals the gap.
+SHARDS_PATHS = [
+    "M17.00 0.00A17 17 0 0 0 0.00 17.00L0.00 65.31Q0.00 67.51 2.11 66.90L39.13 56.29Q41.24 55.68 42.35 53.78L57.13 28.58Q58.24 26.68 58.24 24.48L58.24 2.20Q58.24 0.00 56.04 0.00Z",
+    "M100.00 23.48Q100.00 21.28 98.44 19.72L80.28 1.56Q78.72 0.00 76.52 0.00L70.33 0.00Q68.13 0.00 68.13 2.20L68.13 23.19Q68.13 25.39 69.96 26.62L98.18 45.66Q100.00 46.89 100.00 44.69Z",
+    "M83.00 100.00A17 17 0 0 0 100.00 83.00L100.00 61.02Q100.00 58.82 98.18 57.59L66.61 36.30Q64.79 35.07 63.68 36.97L51.17 58.30Q50.06 60.20 50.95 62.21L66.88 97.99Q67.78 100.00 69.98 100.00Z",
+    "M0.00 83.00A17 17 0 0 0 17.00 100.00L54.75 100.00Q56.95 100.00 56.06 97.99L42.63 67.84Q41.74 65.83 39.62 66.43L2.11 77.19Q0.00 77.80 0.00 80.00Z",
+]
+
+
+def shards(tile, colours):
+    paths = "".join(f'<path fill="{c}" d="{d}"/>' for c, d in zip(colours, SHARDS_PATHS))
+    return 118, f'<rect width="118" height="118" fill="{tile}"/><g transform="translate(9 9)">{paths}</g>'
+
+
+SHARDS = {
+    "light": shards("#FAF8F4", ["#1A1815", "#A33E14", "#6E675D", "#A8A194"]),
+    "dark": shards("#0C0B0A", ["#D9D4CA", "#D95F2D", "#A39C90", "#6E675D"]),
+}
+
 # name: (size of the drawing, drawing). Backgrounds are square: the card clips them to its corners.
 LOGOS = {
     "indexed": (32, '<g shape-rendering="crispEdges"><rect width="32" height="32" fill="#0B0D10"/><path d="M6 6h9v2h-9zM6 8h2v7h-2zM17 24h9v2h-9zM24 17h2v7h-2z" fill="#F2F4F6"/><rect x="14" y="14" width="4" height="4" fill="#2340FF"/></g>'),
-    "shards": (72, '<rect width="72" height="72" fill="#171614"/><g transform="translate(13.5 15.2) scale(.4167)" fill="none" stroke-width="3.6" stroke-linejoin="round"><path d="M70 2L73.5 13.2Q67.6 31.2 82.8 42.6L92 72L12 96L26 44L70 2Z" stroke="#ECE9E3"/><path d="M85.9 9.3Q80 27.3 95.2 38.7L100.6 19.2Z" stroke="#E8622C"/></g>'),
+    "shards": SHARDS["dark"],
     "vibe": (96, '<rect width="96" height="96" fill="#D4FF00"/><path d="M16 26H32L40 48L48 26H64L48 70H32Z" fill="#0A0A0C"/><rect x="68" y="58" width="14" height="12" fill="#0A0A0C"/>'),
 }  # fmt: skip
 
@@ -104,6 +123,8 @@ def main() -> None:
             save(f"badge-{slug(text)}", theme, svg(w, 28, text, body))
 
         for name, (grid, logo) in LOGOS.items():
+            if name == "shards":
+                grid, logo = SHARDS[theme]
             # edge to edge: the logo fills the card up to its border
             body = '<clipPath id="c"><rect x="1" y="1" width="46" height="46" rx="9"/></clipPath>'
             body += box(48, 48, 10, c, 3)
